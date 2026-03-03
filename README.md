@@ -10,11 +10,11 @@ single-cell transcriptomics.
 ---
 
 ## 🔬 Current Position
-
-**Research Trainee — Wellcome Sanger Institute**, Cambridge, UK *(2026 – Present)*  
-Working on CRISPR-Cas9 perturbation assays in activated human CD4+ T cells, 
-including experimental design, lentiviral transduction, Cas9 electroporation, 
-and flow cytometry readouts.
+**Researcher & Lecturer — Universidad Peruana de Ciencias Aplicadas (UPC)**, Lima, Perú  
+*(July 2024 – Present)*
+* **Epitranscriptomics & Prime Editing:** Leveraging ONT direct RNA-seq and Prime Editing (*rluA* KO) to profile stress-induced mRNA modifications in *E. coli*.
+* **Microbial Genomics:** Executing genome mining for BGCs in antagonistic bacteria and comparative genomics of pathogens (*Vibrio*).
+* **Environmental Metagenomics:** Modeling nitrite metabolism and population dynamics via 16S/shotgun sequencing under environmental stress.
 
 ---
 
@@ -47,8 +47,8 @@ genomic analysis.
 
 **Wet Lab**  
 Oxford Nanopore Technologies (ONT) · CRISPR-Cas12 · CRISPR-Cas9 · 
-mRNA modification analysis · PCR/RT-qPCR · PBMC isolation · 
-Directed mutagenesis · Lentiviral transduction · Flow cytometry
+mRNA modification analysis · PCR/RT-qPCR · protein production · 
+Directed mutagenesis · prime editing · 
 
 **Bioinformatics**  
 Ubuntu/Linux CLI · Quality control and filtering · De novo bacterial 
